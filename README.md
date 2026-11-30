@@ -1,7 +1,7 @@
 ⚔️ Pathfinder: WOTR – Mod Collection
 Welcome! 👋
 
-This repository is a collection of mods, gameplay tweaks, enhancements, and experiments for Pathfinder: Kingmaker.
+This repository is a collection of mods, gameplay tweaks, enhancements, and experiments for Pathfinder: WOTR.
 
 The goal is to keep everything organised in one place, with new additions, updates, and projects being added over time.
 
